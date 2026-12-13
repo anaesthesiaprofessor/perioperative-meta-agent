@@ -1,0 +1,20 @@
+{
+  "prisma_version": "2020",
+  "database": "PubMed",
+  "identification": {
+    "records_identified_from_databases": 181,
+    "duplicate_records_removed": 0
+  },
+  "screening": {
+    "records_screened_title_abstract": 181,
+    "records_excluded_title_abstract": null,
+    "reports_sought_for_retrieval": null,
+    "reports_not_retrieved": null,
+    "reports_assessed_for_eligibility_full_text": null,
+    "reports_excluded_full_text": null
+  },
+  "included": {
+    "studies_included_in_review": null,
+    "reports_of_included_studies": null
+  }
+}
