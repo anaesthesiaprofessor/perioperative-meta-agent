@@ -1,0 +1,10 @@
+study,found,score,pmid,matched_title
+Elhakim 2002,True,1.0,12419717,Dexamethasone 8 mg in combination with ondansetron 4 mg appears to be the optimal dose for the prevention of nausea and vomiting after laparoscopic cholecystectomy.
+Biswas 2003,True,1.0,12492802,Comparison of granisetron and granisetron plus dexamethasone for the prevention of postoperative nausea and vomiting after laparoscopic cholecystectomy.
+Nesek-Adam 2007,True,1.0,17285386,"Comparison of dexamethasone, metoclopramide, and their combination in the prevention of postoperative nausea and vomiting after laparoscopic cholecystectomy."
+Gautam 2008,True,1.0,20071813,Antiemetic prophylaxis against postoperative nausea and vomiting with ondansetron-dexamethasone combination compared to ondansetron or dexamethasone alone for patients undergoing laparoscopic cholecystectomy.
+Jo 2012,True,1.0,22358123,"Ramosetron, dexamethasone, and their combination for the prevention of postoperative nausea and vomiting in women undergoing laparoscopic cholecystectomy."
+Kumar 2013,False,0.742,,NOT FOUND
+Ryu 2013,True,1.0,23313969,"Ramosetron vs. ramosetron plus dexamethasone for the prevention of postoperative nausea and vomiting (PONV) after laparoscopic cholecystectomy: prospective, randomized, and double-blind study."
+Ahsan 2014,True,1.0,24864592,Comparison of efficacy of ondansetron and dexamethasone combination and ondansetron alone in preventing postoperative nausea and vomiting after laparoscopic cholecystectomy.
+Ko-iam 2015,True,1.0,25920297,"Metoclopramide, versus its combination with dexamethasone in the prevention of postoperative nausea and vomiting after laparoscopic cholecystectomy: a double-blind randomized controlled trial."
