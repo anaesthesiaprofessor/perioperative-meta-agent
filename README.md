@@ -17,6 +17,7 @@ perioperative-meta-agent/
 ├── data/
 │   ├── benchmarks/
 │   │   └── initial_10_scan.md
+│   │   └── day5_awad_8mg_recall.csv
 │   ├── raw/
 │   │   └── pubmed_raw.csv
 │   └── processed/
@@ -25,6 +26,7 @@ perioperative-meta-agent/
 └── notebooks/
     └── 01_pubmed_entrez_fetch.ipynb
     └── 02_dedup_and_prisma_counts.ipynb
+    └── 03_benchmark_recall_check.ipynb
 ```
 **Day 1:** Defined the PICO protocol, inclusion/exclusion criteria, and 5 screening edge cases in configs/protocol_v1.md.
 
@@ -33,3 +35,5 @@ perioperative-meta-agent/
 **Day 3:** Created notebooks/01_pubmed_entrez_fetch.ipynb using Bio.Entrez and pandas to fetch PubMed records, count/remove duplicates, and save pubmed_raw.csv (data/raw/) and pubmed_dedup.csv (data/processed/).
 
 **Day 4:** Verified duplicate counts, generated PRISMA 2020 identification and screening counts in data/processed/prisma_counts.json, and linked/saved files across Google Colab, Google Drive, and GitHub.
+
+**Day 5:** Validated search recall in notebooks/03_benchmark_recall_check.ipynb against the 9 laparoscopic cholecystectomy RCTs using 8 mg IV dexamethasone extracted from Awad et al. (Int J Surg, 2016; PMID: 27793640). Captured 8/9 (88.9%) with exact normalized title matches; confirmed the single miss (Kumar et al., 2013, indexed via medind.nic.in) was absent from the PubMed pull (the 0.742 best similarity score matched an unrelated 2019 study, PMID: 31198253). Logged results in data/benchmarks/day5_awad_8mg_recall.csv and retained the search query without over-broadening.
