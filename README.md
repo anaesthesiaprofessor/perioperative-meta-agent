@@ -16,7 +16,7 @@ perioperative-meta-agent/
 │   └── search_strategy.md
 ├── data/
 │   ├── benchmarks/
-│   │   └── initial_7_scan.md
+│   │   └── initial_10_scan.md
 │   ├── raw/
 │   │   └── pubmed_raw.csv
 │   └── processed/
@@ -28,7 +28,7 @@ perioperative-meta-agent/
 ```
 **Day 1:** Defined the PICO protocol, inclusion/exclusion criteria, and 5 screening edge cases in configs/protocol_v1.md.
 
-**Day 2:** Built and ran the PubMed MeSH + Boolean search strategy in configs/search_strategy.md (181 initial hits), and logged initial classifications for the first 7 results in data/benchmarks/initial_7_scan.md.
+**Day 2:** Built and ran the PubMed MeSH + Boolean search strategy in configs/search_strategy.md (181 initial hits), and logged initial classifications for the first 10 results in data/benchmarks/initial_10_scan.md.
 
 **Day 3:** Created notebooks/01_pubmed_entrez_fetch.ipynb using Bio.Entrez and pandas to fetch PubMed records, count/remove duplicates, and save pubmed_raw.csv (data/raw/) and pubmed_dedup.csv (data/processed/).
 
