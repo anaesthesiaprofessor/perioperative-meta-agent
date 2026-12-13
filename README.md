@@ -26,7 +26,7 @@ perioperative-meta-agent/
     └── 01_pubmed_entrez_fetch.ipynb
     └── 02_dedup_and_prisma_counts.ipynb
 ```
-**Day 1: Defined the PICO protocol, inclusion/exclusion criteria, and 5 screening edge cases in configs/protocol_v1.md.
+**Day 1:** Defined the PICO protocol, inclusion/exclusion criteria, and 5 screening edge cases in configs/protocol_v1.md.
 
 **Day 2:** Built and ran the PubMed MeSH + Boolean search strategy in configs/search_strategy.md (181 initial hits), and logged initial classifications for the first 7 results in data/benchmarks/initial_7_scan.md.
 
