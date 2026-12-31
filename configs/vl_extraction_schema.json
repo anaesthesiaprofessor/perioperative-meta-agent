@@ -1,0 +1,13 @@
+{
+  "pmid": "string",
+  "year": "integer",
+  "blade_geometry": ["macintosh_vl", "hyperangulated_vl", "channeled_vl", "dl_comparator", "unclear"],
+  "setting": ["elective_or", "icu", "ed", "prehospital", "unclear"],
+  "airway_profile": ["routine", "predicted_difficult", "c_spine_immobilized", "mixed", "unclear"],
+  "operator_level": ["experienced", "novice_trainee", "mixed", "unclear"],
+  "device_power_model": ["reusable", "single_use", "hybrid_blade", "unclear"],
+  "first_pass_success_reported": "boolean",
+  "human_factors_notes": ["fogging", "secretions_blood", "stylet_bougie", "ergonomics_glare", "none_reported"],
+  "hitl_status": ["pending", "verified", "flagged"],
+  "hitl_reviewer": "string"
+}
